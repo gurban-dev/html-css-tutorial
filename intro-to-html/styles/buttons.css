@@ -1,0 +1,429 @@
+/*Give instructons to the computer on how
+  to modify the appearance of a button.
+
+  To target a class in CSS, have a "."
+  prepend the class name.*/
+.subscribe-button {
+    background-color: rgb(204, 0, 0);
+    color: white;
+    border: none;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-left: 16px;
+    padding-right: 16px;
+    border-radius: 2px;
+
+    /*Display a hand whenever the
+      mouse is over the button.*/
+    cursor: pointer;
+
+    /*Adds eight pixels of space to
+      the right of the button.*/
+    margin-right: 8px;
+
+    /*"transition" determines how fast the
+      opacity of the HTML will transition
+      to the value set for the "opacity"
+      property.*/
+    transition: opacity 0.15s;
+
+    /*By default a browser will align buttons based on the text
+      of each button.
+      The "vertical-align" property will align buttons to the top.*/
+    vertical-align: top;
+}
+
+/*Add an effect to the subscribe button
+  when it is hovered over.*/
+.subscribe-button:hover {
+    /*"opacity" determines how transparent an HTML
+      element is. It takes a value between zero
+      and one.*/
+    opacity: 0.8;
+    /* background-color: green; */
+}
+
+/*The background colour of the subscribe button
+will be blue while it is clicked.*/
+.subscribe-button:active {
+    /*If the opacity value for the "active" selector for a
+    button's class is lower than the opacity value for the
+    class' "hover" selector, then the button will become
+    more transparent while it is clicked.*/
+    opacity: 0.5;
+    /* background-color: blue; */
+}
+
+.join-my-channel {
+    background-color: white;
+    border-color: rgb(6, 95, 212);
+    /*Makes the colour be the same
+    everywhere for a button.*/
+    border-style: solid;
+    border-width: 1px;
+
+    /*Text colour of the button.*/
+    color: rgb(6, 95, 212);
+    border-radius: 2px;
+    cursor: pointer;
+
+    /*It is not a good idea to hard-code the height and
+    width for a button element because if the button's
+    text changes, the dimensions of the button may become
+    too small. Use padding instead to add spacing on the
+    inside of a button. When using padding, a button will
+    resize if its text changes, but the spacing on its
+    inside will be maintained.*/
+    /* height: 36px;
+width: 62px; */
+    padding-left: 30px;
+    padding-top: 20px;
+
+    /*In the following line, it is being specified that the
+    "background-color" and "color" attribute will transition
+    through a duration of one second.
+
+    Avoid putting the "transition" property inside the "hover"
+    selector.*/
+    transition: background-color 0.15s, color 0.15s;
+}
+
+.join-my-channel:hover {
+    background-color: rgb(6, 95, 212);
+    color: rgb(255, 255, 255);
+}
+
+.join-my-channel:active {
+    opacity: 0.7;
+}
+
+.tweet-button {
+    background-color: rgb(29, 155, 240);
+
+    /*Text colour of the button.*/
+    color: white;
+    border: none;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-right: 16px;
+    padding-left: 16px;
+
+    /*Assign a pixel value that is half of the pixel value for the
+    height or width attribute, depending on which attribute has
+    a lower value.*/
+    border-radius: 18px;
+
+    /*Font weight of the button's text.*/
+    font-weight: bold;
+    font-size: 15px;
+    cursor: pointer;
+    margin-left: 8px;
+
+    /*The "box-shadow" will appear over a duration of
+      0.15 seconds.*/
+    transition: box-shadow 0.15s;
+    vertical-align: top;
+}
+
+.tweet-button:hover {
+    /*Four values are set for the "box-shadow" property.
+    First value - determines the horizontal position of the shadow.
+    Second value - determines the vertical position of the shadow.
+    Third value - determines how blurred the shadow is.
+    Fourth value - determines the colour of the shadow.
+    
+    The fourth value of rgba() determines the opacity of the colour.
+    
+    Putting the "box-shadow" property inside the "hover" selector
+    makes the shadow appear only when the button is hovered over.*/
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.15);
+}
+
+.request-now-button {
+    background-color: rgb(0, 0, 0);
+    color: white;
+    padding-top: 12px;
+    padding-bottom: 12px;
+    padding-right: 15px;
+    padding-left: 15px;
+    border: none;
+    margin-left: 8px;
+    cursor: pointer;
+    transition: opacity 0.15s;
+}
+
+.request-now-button:hover {
+    opacity: 0.8;
+}
+
+.amazon-button {
+    background-color: rgba(255, 216, 20);
+    color: rgb(0, 0, 0);
+    padding-top: 7px;
+    padding-bottom: 7px;
+    padding-right: 35px;
+    padding-left: 35px;
+    border: none;
+    margin-left: 8px;
+    cursor: pointer;
+    border-radius: 15px;
+}
+
+.amazon-button:hover {
+    background-color: rgb(245, 205, 3);
+}
+
+.sign-up-button {
+    color: rgb(255, 255, 255);
+    background-color: rgb(46, 164, 79);
+    margin-left: 8px;
+    cursor: pointer;
+    border: none;
+    border-radius: 6px;
+    font-weight: bold;
+    padding-top: 12px;
+    padding-bottom: 12px;
+    padding-right: 17px;
+    padding-left: 17px;
+    font-size: 15px;
+    transition: box-shadow 0.15s;
+}
+
+.sign-up-button:hover {
+    /*box-shadow: horizontal position, vertical position,
+                  amount of blurriness, colour of the shadow*/
+    box-shadow: 0px 5px 8px rgba(0, 0, 0, 0.15);
+}
+
+.get-started-button {
+    background-color: rgb(121, 82, 179);
+    color: rgb(255, 255, 255);
+    margin-left: 8px;
+    margin-right: 8px;
+    cursor: pointer;
+    border: none;
+    border-radius: 4px;
+    font-weight: bold;
+    padding-top: 12px;
+    padding-bottom: 12px;
+    padding-right: 20px;
+    padding-left: 20px;
+    transition: background-color 0.15s;
+}
+
+.get-started-button:hover {
+    background-color: rgb(99, 60, 156);
+}
+
+.download-button {
+    color: rgb(108, 117, 125);
+    background-color: rgb(255, 255, 255);
+    cursor: pointer;
+    border-radius: 4px;
+    border-style: solid;
+    font-weight: bold;
+    padding-top: 12px;
+    padding-bottom: 12px;
+    padding-right: 17px;
+    padding-left: 17px;
+    border-width: 1px;
+    transition: background-color 0.15s, color 0.15s;
+}
+
+.download-button:hover {
+    background-color: rgb(108, 117, 125);
+    color: rgb(255, 255, 255);
+}
+
+.apply-on-company-website {
+    background-color: rgb(10, 102, 194);
+    color: rgb(255, 255, 255);
+    padding-top: 12px;
+    padding-bottom: 12px;
+    padding-right: 24px;
+    padding-left: 24px;
+    border-radius: 20px;
+    border: none;
+    font-size: 15px;
+    font-weight: bold;
+    margin-left: 8px;
+    cursor: pointer;
+    transition: background-color 0.15s;
+}
+
+.apply-on-company-website:hover {
+    background-color: rgb(2, 70, 138);
+}
+
+.save-button {
+    background-color: rgb(255, 255, 255);
+    color: rgb(10, 102, 194);
+    padding-top: 12px;
+    padding-bottom: 12px;
+    padding-right: 24px;
+    padding-left: 24px;
+    border-radius: 30px;
+    border-color: rgb(10, 102, 194);
+    font-size: 15px;
+    font-weight: bold;
+    margin-left: 8px;
+    border-width: 1px;
+    border-style: solid;
+    cursor: pointer;
+    transition: background-color 0.15s, border-width 0.15s;
+}
+
+.save-button:hover {
+    background-color: rgb(226, 240, 254);
+    border-width: 2px;
+}
+
+.back-to-amazon-link {
+    color: rgb(0, 113, 133);
+}
+
+.back-to-amazon-link:hover {
+    color: rgb(199, 81, 31);
+}
+
+.nike-black-running-shoes {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.thirty-nine-in-stock {
+    color: rgb(0, 136, 0);
+    font-weight: bold;
+}
+
+.add-to-cart-button {
+    background-color: rgb(249, 217, 76);
+    height: 30px;
+    width: 110px;
+    border-radius: 15px;
+    border: none;
+    cursor: pointer;
+    margin-right: 8px;
+}
+
+.add-to-cart-button:hover {
+    background-color: rgb(247, 202, 0);
+}
+
+.add-to-cart-button:active {
+    opacity: 0.5;
+}
+
+.buy-now-button {
+    background-color: rgb(255, 164, 28);
+    height: 30px;
+    width: 110px;
+    border-radius: 15px;
+    border: none;
+    cursor: pointer;
+}
+
+.buy-now-button:hover {
+    background-color: rgb(250, 137, 0);
+}
+
+.buy-now-button:active {
+    opacity: 0.5;
+}
+
+/*CSS Box Model
+  -how much space an element takes up (use padding)
+  -how far it is away from other elements (use margin)
+*/
+
+.back-button {
+    margin-right: 8px;
+    padding-top: 8px;
+    padding-bottom: 8px;
+    font-size: 16px;
+}
+
+.search-result {
+    margin-left: 4px;
+    margin-right: 4px;
+    font-size: 18px;
+}
+
+.next-button {
+    margin-left: 8px;
+    padding-top: 8px;
+    padding-bottom: 8px;
+    font-size: 16px;
+}
+
+.stretch-button {
+    background-color: green;
+    color: rgb(255, 255, 255);
+    border: none;
+    font-size: 18px;
+    padding-top: 8px;
+    padding-bottom: 8px;
+    padding-left: 15px;
+    padding-right: 15px;
+    cursor: pointer;
+    transition: padding-top 1s, padding-bottom 1s, padding-left 1s,
+        padding-right 1s;
+    /*In this case, assigning "top" to the "vertical-align" property
+    ensures that the button element stays in the same position when
+    it is hovered over.*/
+    vertical-align: top;
+}
+
+.stretch-button:hover {
+    padding-top: 18px;
+    padding-bottom: 18px;
+    padding-left: 36px;
+    padding-right: 36px;
+}
+
+.shadow-button {
+    background-color: green;
+    color: rgb(255, 255, 255);
+    border: none;
+    font-size: 18px;
+    padding-top: 8px;
+    padding-bottom: 8px;
+    padding-left: 16px;
+    padding-right: 16px;
+    cursor: pointer;
+    box-shadow: 3px 3px 5px rgba(0, 0, 0, 0.3);
+}
+
+.shadow-button:active {
+    margin-top: 3px;
+    margin-left: 3px;
+    box-shadow: none;
+}
+
+.green-stretch-button {
+    background-color: green;
+    color: rgb(255, 255, 255);
+    border: none;
+    font-size: 18px;
+    padding-top: 8px;
+    padding-bottom: 8px;
+    cursor: pointer;
+
+    padding-left: 15px;
+    padding-right: 15px;
+
+    margin-left: 10px;
+    margin-right: 10px;
+
+    transition: padding 0.15s, margin 0.15s;
+}
+
+.green-stretch-button:hover {
+    /*The increase in the padding is equal to the decrease in the
+      margins. This way hovering over the button does not cause
+      the ones located to the left and right of it, to move.*/
+    padding-left: 25px;
+    padding-right: 25px;
+    margin-left: 0px;
+    margin-right: 0px;
+}

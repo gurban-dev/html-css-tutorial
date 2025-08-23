@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Grid Practice</title>
+    </head>
+    <body style="padding-bottom: 1000px;">
+        <div style="
+            display: grid;
+            /*100 pixels will be the width of
+              of the first and second columns.
+              
+              <div> elements are block elements by default,
+              meaning that they are supposed to occupy the
+              entire line. When placed into a grid, they only
+              occupy their respective column instead.
+              
+              Unlike inline-block elements, there is no extra
+              horiontal space between the two <div> elements.*/
+            grid-template-columns: 100px 100px;
+        ">
+            <!--The "style" attribute is unique because
+                it lets us write "inline styles" which
+                is CSS written inside a line of HTML.
+                
+                For real websites, styles are put in a
+                separate file because inline styles make
+                the HTML more difficult to read.-->
+            <div style="background-color: 
+            lightblue;">div 1</div>
+            <!--<p>text</p> was added to demonstrate that
+                grid elements maintain alignment much better
+                than inline-blocks.-->
+            <div style="background-color: 
+            lightpink;">div 2<p>text</p></div>
+        </div>
+
+        <!--The third column will be 200 pixels wide.-->
+        <div style="
+            margin-top: 30px;
+            display: grid;
+            grid-template-columns: 100px 100px
+            200px;
+        ">
+            <div style="background-color: 
+            lightblue;">100px</div>
+
+            <div style="background-color: 
+            lightpink;">100px<p>text</p></div>
+
+            <div style="background-color: 
+            lightblue;">200px</div>
+
+            <!--The fourth <div> element wraps around
+                onto a second row because there are
+                only three columns.-->
+            <div style="background-color: 
+            lightpink;">100px</div>
+        </div>
+
+        <!--"fr" means free space or to occupy
+            the remaining space on a grid.-->
+        <div style="
+            margin-top: 30px;
+            display: grid;
+            grid-template-columns: 100px 1fr;
+        ">
+            <div style="background-color: 
+            lightblue;">100px</div>
+
+            <div style="background-color: 
+            lightpink;">1fr</div>
+        </div>
+
+        <!--In a grid if there are more elements than
+            columns, the elements will begin wrapping
+            around to the second row.
+        
+            The second and third columns will occupy
+            the remaining horizontal space, but the
+            third column will be twice as wide as
+            the second column.-->
+        <div style="
+            margin-top: 30px;
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            /*The gap between the columns will be
+              twenty pixels and forty between the
+              rows.*/
+            column-gap: 20px;
+            row-gap: 40px;
+        ">
+            <div style="background-color: 
+            lightblue; height: 200px;">1fr</div>
+
+            <div style="background-color: 
+            lightpink; height: 200px;">1fr</div>
+
+            <div style="background-color: 
+            lightblue; height: 200px;">1fr</div>
+
+            <div style="background-color: 
+            lightpink; height: 200px;">1fr</div>
+
+            <div style="background-color: 
+            lightblue; height: 200px;">1fr</div>
+
+            <div style="background-color: 
+            lightpink; height: 200px;">1fr</div>
+        </div>
+    </body>
+</html>

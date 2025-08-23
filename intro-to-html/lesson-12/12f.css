@@ -1,0 +1,45 @@
+div {
+    font-family: Arial;
+}
+
+.header {
+    background-color: rgb(120, 82, 178);
+    color: white;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    /*Assigning "center" to the "align-items"
+      property will vertically center elements.*/
+    align-items: center;
+    /*Fifteen pixels away from the left and
+      right borders of the container.*/
+    padding: 0 15px;
+}
+
+.home-link {
+    font-weight: bold;
+}
+
+.text-box {
+    width: 500px;
+    border: none;
+    /*Creates twelve pixels of space between the top
+      and bottom of the input bar and the borders of
+      the <div> assigned "header".*/
+    margin-top: 12px;
+    margin-bottom: 12px;
+    height: 30px;
+    border-radius: 15px;
+    /*Moves the placeholder twenty pixels to
+      the right of the input bar's border.*/
+    padding-left: 20px;
+}
+
+.button {
+    background-color: rgb(120, 82, 178);
+    color: rgb(255, 255, 255);
+    font-size: 16px;
+    border: 1px solid rgb(255, 255, 255);
+    border-radius: 2px;
+    padding: 8px 15px;
+}

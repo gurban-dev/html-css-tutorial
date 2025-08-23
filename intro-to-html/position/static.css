@@ -1,0 +1,49 @@
+/*"static" is the default position that all of the HTML
+  elements will have when they enter onto the page.*/
+.parent {
+    /*Setting the position of a parent container to relative,
+      absolute, sticky, or fixed allows its child elements to
+      be positioned absolutely in it.*/
+    position: relative;
+
+    /*If we make the view height of the page 200, we can see
+      that the element with "fixed" positioning will remain
+      in the same place no matter how far we scroll.*/
+    height: 200vh;
+}
+
+.child-one {
+    /*"relative" positioning acts similarly to static
+      positioning, but it allows you to change the top,
+      left, right, and bottom of an element.*/
+    /* position: relative; */
+
+    /*Moved the element ten pixels to the right from its
+      initial position. "relative" positioning removes
+      an element from the document flow, so an element
+      will overflow its adjacent elements rather than
+      causing their positions to shift with it.*/
+    /* left: 10px; */
+
+    /*"absolute" positioning completely removes the element
+      from the document flow. Useful when you want to stick
+      something in a specific position, but don't want
+      anything else to move around it. Assigning 0 to "top"
+      would move the element to the very top of the screen.*/
+    /* position: absolute;
+    top: 0; */
+
+    /*"fixed" positions itself based on the entire HTML page
+      and not just the parent that has the correct position
+      on it.*/
+    /* position: fixed;
+    top: 0; */
+
+    /*By default, "sticky" position is relative, but as soon
+      as it scrolls outside of the page it becomes "fixed"
+      positioned.*/
+}
+
+.child-two {}
+
+.child-three {}

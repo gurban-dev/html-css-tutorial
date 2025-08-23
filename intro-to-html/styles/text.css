@@ -1,0 +1,285 @@
+/*CSS Specificty
+  If there are multiple lines setting the same property
+  for an HTML element, there is a priority that the
+  browser follows.
+
+  The selector that is more specific has higher priority.
+  The ".video-stats" class name selector while "p" is an
+  element name selector. Class name selectors always have
+  higher priority than element name selectors, so the HTML
+  element with the "video-stats" class will have a twenty
+  pixels assign to its "margin-bottom" property rather than
+  zero.*/
+
+/*To avoid repeating code, have a style target all
+  elements of a particular type if all elements of
+  that type should have the same style.*/
+p {
+    /*The font family "Roboto" was loaded from the following
+      google link: https://fonts.google.com/
+    */
+    /* font-family: Roboto;
+    margin-top: 0;
+    margin-bottom: 0; */
+}
+
+.thumbnail {
+    width: 300px;
+    display: block;
+}
+
+.search-bar {
+    display: block;
+}
+
+.video-title {
+    /*In order to have the text take up two
+      lines instead of one, a width is set.*/
+    width: 300px;
+    /*The "line-height" property adjusts
+      spacing between lines.*/
+    /* line-height: 24px; */
+    /*font-style: italic;
+      text-align: center; */
+}
+
+.video-preview {
+    width: 300px;
+    /*inline-block means an element will occupy only
+      as much space as it needs, so that it doesn't
+      take up the entire line.*/
+    display: inline-block;
+
+    /*<div> containers that have different heights will not
+      line up vertically which is why we must specify the
+      vertical alignment.*/
+    vertical-align: top;
+    margin-right: 15px;
+}
+
+.video-stats {
+    font-size: 16px;
+    color: rgb(96, 96, 96);
+    /*The default top and bottom margins for
+      a paragraph element can be adjusted.*/
+    margin-bottom: 20px;
+}
+
+.video-author {
+    font-size: 16px;
+    color: rgb(96, 96, 96);
+    margin-bottom: 20px;
+}
+
+.video-description {
+    font-size: 14px;
+    color: rgb(96, 96, 96);
+    width: 280px;
+    line-height: 22px;
+    margin-bottom: 100px;
+}
+
+.apple-text {
+    margin-bottom: 50px;
+    font-size: 14px;
+    background-color: rgb(227, 65, 64);
+    color: white;
+    text-align: center;
+    padding-top: 18px;
+    padding-bottom: 18px;
+}
+
+.span-example {
+    color: red;
+    /*The following line adds spacing to the <span>
+      text element that has the ".span-example"
+      selector assigned to it.*/
+    margin-left: 12px;
+}
+
+.span-example:hover {
+    text-decoration: underline;
+}
+
+.shop-link:hover {
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+.tahoma {
+    font-family: Tahoma;
+    font-size: 30px;
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+.biggest-deals {
+    font-size: 26px;
+    font-weight: bold;
+    margin-top: 15px;
+    font-family: Arial;
+}
+
+.sales-end {
+    font-family: Arial;
+    font-size: 18px;
+    font-style: italic;
+    color: red;
+    margin-top: 8px;
+}
+
+.html-css-course {
+    font-family: verdana;
+    font-weight: bold;
+    font-size: 18px;
+    margin-top: 15px;
+}
+
+.beginner-to-pro {
+    font-family: verdana;
+    color: rgb(100, 100, 100);
+    margin-top: 3px;
+}
+
+.course-description {
+    font-family: Verdana;
+    margin-top: 18px;
+    line-height: 22px;
+}
+
+.get-started {
+    background-color: green;
+    color: rgb(255, 255, 255);
+    border: none;
+    padding-top: 8px;
+    padding-bottom: 8px;
+    padding-left: 16px;
+    padding-right: 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-top: 18px;
+}
+
+.shopping {
+    font-size: 28px;
+    font-weight: bold;
+    font-family: Arial;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.apple-at-work {
+    font-family: Arial;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.learn-more {
+    font-family: Arial;
+    text-align: center;
+    color: rgb(58, 108, 99);
+    margin-bottom: 50px;
+}
+
+.new {
+    font-family: Arial;
+    text-align: center;
+    color: rgb(245, 99, 0);
+    margin-bottom: 10px;
+}
+
+.macbook-pro {
+    font-family: Arial;
+    text-align: center;
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.supercharged {
+    font-family: Arial;
+    text-align: center;
+    font-size: 45px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.from-1999 {
+    font-family: Arial;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.paragraphForBuyBtn {
+    font-family: Arial;
+    text-align: center;
+}
+
+.buy {
+    background-color: rgb(0, 113, 227);
+    color: rgb(255, 255, 255);
+    padding-top: 7px;
+    padding-bottom: 7px;
+    padding-left: 15px;
+    padding-right: 15px;
+    border-radius: 30px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.stock-price {
+    font-family: Arial;
+    font-size: 32px;
+    margin-top: 20px;
+    margin-bottom: 5px;
+}
+
+.currency {
+    font-family: Arial;
+    font-size: 16px;
+    color: rgb(100, 100, 100);
+}
+
+.daily-change {
+    font-family: Arial;
+    color: rgb(24, 128, 56);
+    margin-bottom: 8px;
+}
+
+.after-hours {
+    font-family: Arial;
+    color: rgb(100, 100, 100);
+}
+
+.hourly-change {
+    font-family: Arial;
+    color: rgb(235, 39, 39);
+}
+
+.tweet-header {
+    font-family: Arial;
+    font-size: 18px;
+    margin-bottom: 5px;
+    margin-top: 25px;
+}
+
+.tweet-author {
+    font-weight: bold;
+}
+
+.tweet-info {
+    color: rgb(100, 100, 100);
+}
+
+.tweet {
+    font-family: Arial;
+    font-size: 18px;
+    width: 600px;
+    line-height: 25px;
+    margin-bottom: 20px;
+}
+
+.twitter-handle {
+    color: rgb(29, 155, 240);
+}

@@ -1,0 +1,364 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;&display=swap');
+
+/*Define custom properties on the :root pseudo-class,
+  so that they can be referenced globally.*/
+:root {
+  /*These are all CSS custom properties.*/
+  --primary-color: #00605f;
+  --secondary-color: #017479;
+  --text-dark: #0f172a;
+  --text-light: #94a3b8;
+  --white: #ffffff;
+  --max-width: 1400px;
+}
+
+/*The universal selector (*) selects
+  all HTML elements on the page.*/
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Montserrat", sans-serif;
+  /*CSS gradients let you display smooth transitions
+      between two or more specified colors.
+      
+      Linear Gradients go down/up/left/right/diagonally.
+
+      To create a linear gradient you must define at
+      least two color stops. Color stops are the colors
+      you want to render smooth transitions among.*/
+  background: linear-gradient(to right,
+      rgba(2, 82, 89, 0.9),
+      rgba(255, 255, 255, 0)),
+    url("assets/ng.jpg");
+  /*background-position: horizontal-pos vertical-pos*/
+  background-position: center center;
+  /*The background-size property specifies
+      the size of the background images.
+      
+      The "cover" value resizes the background image to
+      cover the entire container, even if it has to
+      stretch the image or cut a little bit off one of
+      the edges.*/
+  background-size: cover;
+  /*The background-repeat property sets if/how
+      a background image will be repeated.*/
+  background-repeat: no-repeat;
+}
+
+.container {
+  max-width: var(--max-width);
+  /*min-height defines the minimum height of an element
+      
+      100vh means the element should occupy the web browser's
+      viewport height.*/
+  min-height: 100vh;
+  /*Margins are used to create space around elements,
+      outside of any defined borders.
+
+      With the auto value, the browser calculates the margin.*/
+  margin: auto;
+  /*For the font-size of the p tag, rem refers to the font-size
+      of the root (html) element. So font-size: 1.5rem on the p
+      tag will be interpreted as 1.5 times 18px which is 27px.*/
+  padding: 1rem;
+  /*The display property specifies the display behavior (the
+      type of rendering box) of an element. Displays an element
+      as a block-level flex container.*/
+  display: flex;
+  flex-direction: column;
+
+  background-image: url("../../assets/bg.jpg");
+  height: 100%;
+  /*.Center and scale the image nicely.*/
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  /*"ease-in-out" specifies a transition effect with a slow
+      start and end.*/
+  animation: backgroundFrames 10s infinite ease-in-out;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  /*The gap property defines the size of the gap between
+      the rows and between the columns in flexbox.*/
+  gap: 1rem;
+}
+
+.nav_logo img {
+  max-width: 70px;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  margin-bottom: 50px;
+}
+
+.link a {
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 30px;
+  color: var(--white);
+}
+
+.search {
+  width: 100%;
+  max-width: 300px;
+  /*padding: top-bottom left-right*/
+  padding: .5rem 1rem;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  background-color: var(--white);
+  border-radius: 2rem;
+  transition: 0.3s;
+  margin-bottom: 50px;
+}
+
+.search input {
+  width: 100%;
+  font-size: 1.6rem;
+  color: var(--primary-color);
+  /*An outline is a line drawn outside the element's border.*/
+  outline: none;
+  border: none;
+}
+
+.search input::placeholder {
+  color: var(--secondary-color);
+}
+
+.search span {
+  font-size: 1.5rem;
+  color: var(--primary-color);
+}
+
+.login {
+  padding: .5rem 1rem;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  font-weight: 600;
+  color: var(--white);
+  background-color: var(--primary-color);
+  border-radius: 2rem;
+  cursor: pointer;
+  transition: 0.3s;
+  margin-bottom: 50px;
+  margin-right: 25px;
+}
+
+.login:hover {
+  background-color: var(--secondary-color);
+}
+
+.login span {
+  padding: 5px 8px;
+  font-size: 1.5rem;
+  color: var(--primary-color);
+  background-color: var(--white);
+  border-radius: 100%;
+}
+
+.destination-container {
+  /*An element with position: relative; is positioned
+      relative to its normal position.*/
+  position: relative;
+  padding: 5rem 0 5rem 5rem;
+  /*If an element has flex: 1 , this means the size of
+      all of the other elements will have the same width
+      as their content, but the element with flex: 1 will
+      have the remaining full space given to it.*/
+  flex: 1;
+  /*The "grid" value makes an HTML element a grid container
+      when its display property is set to grid.*/
+  display: grid;
+  /*The grid-template-columns property specifies the number
+      (and the widths) of columns in a grid layout.
+      
+      The values are a space separated list, where each
+      value specifies the size of the respective column.*/
+  grid-template-columns: 1fr 2fr;
+  gap: 2rem;
+  align-items: center;
+}
+
+.travel-logo {
+  height: 180px;
+  border-radius: 90px;
+}
+
+.socials {
+  position: absolute;
+  top: 35rem;
+  right: 0;
+  display: flex;
+  /*The flex-direction property specifies
+    the direction of the flexible items.
+      
+    The "column" value makes the flexible items
+    display vertically, as a column.*/
+  flex-direction: row;
+  gap: 1rem;
+}
+
+.socials::after {
+  position: absolute;
+  content: "";
+  top: -22rem;
+  left: 15px;
+  width: 2px;
+  background-color: var(--white);
+}
+
+.socials span {
+  font-size: 3rem;
+  color: var(--white);
+}
+
+.content h1 {
+  margin-bottom: 1rem;
+  font-size: 4.5rem;
+  font-weight: 800;
+  color: var(--white);
+}
+
+.content h1 span {
+  /*-webkit-text-stroke CSS property specifies the
+    width and color of strokes for text characters.*/
+  -webkit-text-stroke: 2px var(--white);
+  /*-webkit-text-fill-color specifies the fill colour
+    of characters of text. If this property isn't set,
+    the value of the "color" property is used.*/
+  -webkit-text-fill-color: transparent;
+}
+
+.content p {
+  max-width: 350px;
+  margin-bottom: 2rem;
+  line-height: 1.5rem;
+  color: var(--white);
+}
+
+.content .btn {
+  padding: .75rem 2rem;
+  outline: none;
+  border: none;
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--white);
+  background-color: var(--secondary-color);
+  cursor: pointer;
+}
+
+.destination-grid {
+  display: grid;
+  /*The repeat() function lets us specify how many
+    columns we want (3), and what size they should
+    all be (1fr — or one fraction of the available
+    space).*/
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.destination-card {
+  height: 100%;
+  background-color: var(--white);
+  box-shadow: 2px 2px 20px rgba(0, 0, 0, 0.7);
+}
+
+.destination-card img {
+  width: 100%;
+}
+
+.card-content {
+  padding: 1rem;
+}
+
+.card-content h4 {
+  margin-bottom: 0.5rem;
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: var(--text-dark);
+}
+
+.card-content p {
+  margin-bottom: 1rem;
+  font-size: 0.9rem;
+  line-height: 1.5rem;
+  color: var(--text-light);
+}
+
+.card-content .btn {
+  padding: 0.5rem 1rem;
+  outline: none;
+  border: none;
+  font-weight: 500;
+  color: var(--white);
+  background-color: var(--primary-color);
+  cursor: pointer;
+}
+
+@media (width < 12) {
+  .search {
+    max-width: 235px;
+  }
+
+  .destination-container {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (width < 900px) {
+  .nav-links {
+    display: none;
+  }
+
+  .content h1 {
+    font-size: 4rem;
+  }
+
+  .destination-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (width < 600px) {
+  .search {
+    display: none;
+  }
+
+  .destination-container {
+    padding-left: 3rem;
+  }
+
+  .content h1 {
+    font-size: 3rem;
+  }
+
+  .destination-grid {
+    grid-template-columns: repeat(1, 1fr);
+  }
+}
+
+@keyframes backgroundFrames {
+  0% {
+    background-image: url('../../assets/athens.jpg');
+  }
+
+  50% {
+    background-image: url('../../assets/temple-of-poseidon.jpg');
+  }
+
+  100% {
+    background-image: url('../../assets/agios-savvas.jpg');
+  }
+}

@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Position Practice</title>
+    </head>
+    <!--Setting the height property to a large
+        value allows the page to be scrolled.
+        
+        Padding should be added to the header, so
+        that there is always distance between it
+        and the elements near the top.-->
+    <body style="
+        height: 3000px;
+        padding-top: 60px;
+        padding-left: 80px;
+    ">
+        <!--Setting the position property to fixed
+            makes it remain in the same place while
+            the page is being scrolled up and down.
+            
+            The top property specifies how far away
+            the element is from the top of the window.
+            
+            Setting fifty pixels to both the left and right
+            properties will horziontally stretch the element,
+            so that it meets the two conditions.
+
+            Setting a value to the bottom property for the header
+            won't work because the page can be vertically resized.
+            Instead, a height must be set.
+            
+            Use the top, left, right, and bottom properties for
+            an element to resize with a page.
+            
+            Only use the height and width properties if the
+            element shouldn't resize.
+            
+            fixed - places an element in the browser window
+            absolute - places an element on the page
+            
+            The page constantly moves up and down while the
+            browser window does not move.
+            
+            The z-index property determines which elements
+            appear in front and which elements appear behind.
+            By default, elements have a default z-index of zero.-->
+        <div style="
+            background-color: rgb(0, 0, 0);
+            color: rgb(255, 255, 255);
+            position: fixed;
+            top: 0px;
+            left: 0;
+            right: 0;
+            height: 50px;
+            z-index: 100;
+        ">header</div>
+
+        <div style="
+            background-color: green;
+            color: rgb(255, 255, 255);
+            position: fixed;
+            left: 0;
+            bottom: 0;
+            top: 50px;
+            width: 72px;
+        ">
+            sidebar
+
+            <!--Whenever an element with an absolute position is
+                placed inside an element with a fixed position,
+                it will be placed relative to the positioned fixed
+                element.-->
+            <div style="
+                position: absolute;
+                background-color: red;
+                color: rgb(255, 255, 255);
+                top: 0;
+                right: 0;
+            ">
+                X
+            </div>
+        </div>
+
+        <!--absolute - places an element on the page-->
+        <div style="
+            position: absolute;
+            background-color: red;
+            color: rgb(255, 255, 255);
+            top: 60px;
+            right: 10px;
+        ">
+            absolute
+        </div>
+
+        <div style="
+            background-color: lightblue;
+            height: 200px;
+            width: 200px;
+            /*static is the default value for
+              for the position property.*/
+            position: static;
+        ">div 1</div>
+        <div style="
+            background-color: lightpink;
+            height: 200px;
+            width: 200px;
+            position: relative;
+        ">
+            div 2
+            <!--When an element with an absolute position is
+                inside an element with a relative position,
+                it will be positioned on the element rather
+                than the page.-->
+            <div style="
+                position: absolute;
+                background-color: rgb(0, 0, 0);
+                color: rgb(255, 255, 255);
+                bottom: 10px;
+                right: 10px;
+            ">
+                5:00
+            </div>
+        </div>
+    </body>
+</html>

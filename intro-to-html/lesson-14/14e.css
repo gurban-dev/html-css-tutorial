@@ -1,0 +1,68 @@
+body {
+    height: 3000px;
+}
+
+.header {
+    display: flex;
+    /*justify-content aligns the flexible container's
+      items when the items do not use all available
+      space on the main-axis (horizontally).
+      
+      "space-between" simply means the items will
+      have space between them.*/
+    justify-content: space-between;
+    /*The align-items property specifies the
+      vertical alignment for items inside a
+      flexbox or grid container.*/
+    align-items: center;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    /*padding: top-bottom left-right*/
+    padding: 10px 50px;
+    height: 50px;
+    background-color: rgb(255, 255, 255);
+}
+
+.left-section {
+    display: flex;
+    /*The align-items property specifies the
+      vertical alignment for items inside a
+      flexbox or grid container.*/
+    align-items: center;
+}
+
+.profile-picture {
+    width: 40px;
+    height: 40px;
+    /*The object-fit property is used to specify
+      how an <img> or <video> should be resized
+      to fit its container.*/
+    object-fit: cover;
+    border-radius: 20px;
+    margin-right: 10px;
+}
+
+.name {
+    font-weight: bold;
+    font-family: Arial;
+}
+
+.add-friend-button {
+    background-color: rgb(24, 119, 242);
+    color: rgb(255, 255, 255);
+    font-weight: bold;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 6px;
+    margin-right: 3px;
+}
+
+.message-button {
+    background-color: rgb(230, 230, 230);
+    border: none;
+    font-weight: bold;
+    padding: 8px 12px;
+    border-radius: 6px;
+}

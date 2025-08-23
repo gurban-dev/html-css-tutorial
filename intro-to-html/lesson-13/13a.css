@@ -1,0 +1,38 @@
+.flexbox {
+  display: flex;
+  /*By default the flex-direction property
+      is set to "row".*/
+  /* flex-direction: row; */
+  height: 50px;
+}
+
+.column1 {
+  background-color: lightpink;
+  width: 100px;
+  display: flex;
+  /* flex-direction: row; */
+
+  /*The justify-content property aligns the flexible
+      container's items when the items do not use all
+      available space on the main-axis (horizontally).*/
+  justify-content: center;
+
+  /*The align-items property specifies the default
+      alignment for items inside a flexbox or grid
+      container.
+
+      In a flexbox container, the flexbox items are
+      aligned on the cross axis, which is vertical
+      by default.*/
+  align-items: center;
+}
+
+.item1 {
+  background-color: rgb(0, 0, 0);
+  color: rgb(255, 255, 255);
+}
+
+.column2 {
+  background-color: lightblue;
+  width: 200px;
+}

@@ -1,0 +1,31 @@
+.flexbox {
+    display: flex;
+    flex-direction: row;
+    height: 50px;
+}
+
+.column1 {
+    background-color: lightpink;
+    width: 100px;
+}
+
+.column2 {
+    background-color: lightblue;
+    width: 200px;
+}
+
+.row2 {
+    display: flex;
+    /*Set "row" to flex-direction when you want
+      the elements to appear in the same row.*/
+    flex-direction: row;
+    /*The justify-content property aligns the flexible
+      container's items when the items do not use all
+      available space on the main-axis (horizontally).*/
+    justify-content: space-between;
+}
+
+.row2-item {
+    background-color: rgb(0, 0, 0);
+    color: rgb(255, 255, 255);
+}

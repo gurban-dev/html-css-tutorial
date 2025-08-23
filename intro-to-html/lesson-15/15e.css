@@ -1,0 +1,30 @@
+body {
+    height: 3000px;
+}
+
+.product-container {
+    position: relative;
+    /*The div assigned "product-container" to its
+      class attribute must be an inline-block
+      element, so that it does not take up the
+      entire line.*/
+    display: inline-block;
+}
+
+.product-image {
+    width: 300px;
+    height: 300px;
+    /*cover - The image keeps its aspect
+      ratio and fills the given dimension.*/
+    object-fit: cover;
+}
+
+.promotion {
+    position: absolute;
+    top: 10px;
+    right: 0;
+    background-color: rgb(0, 0, 0);
+    color: rgb(255, 255, 255);
+    font-family: Arial;
+    padding: 8px 12px;
+}
